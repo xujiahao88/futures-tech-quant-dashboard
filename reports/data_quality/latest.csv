@@ -1,97 +1,97 @@
 ﻿checked_at,symbol,dataset,severity,check_name,details
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,contract_rolls,21
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,WARN,cleaning_adjustments,3
-2026-12-07 22:58:21.001210+00:00,HC,daily_bars,OK,research_eligibility,eligible_rows=1679/1679
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,contract_rolls,21
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,WARN,cleaning_adjustments,108
-2026-12-07 22:58:21.001210+00:00,I,daily_bars,OK,research_eligibility,eligible_rows=1679/1679
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,contract_rolls,20
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,WARN,cleaning_adjustments,108
-2026-12-07 22:58:21.001210+00:00,J,daily_bars,OK,research_eligibility,eligible_rows=1679/1679
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,contract_rolls,20
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,WARN,cleaning_adjustments,108
-2026-12-07 22:58:21.001210+00:00,JM,daily_bars,OK,research_eligibility,eligible_rows=1679/1679
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,contract_rolls,11
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,WARN,cleaning_adjustments,1
-2026-12-07 22:58:21.001210+00:00,LC,daily_bars,OK,research_eligibility,eligible_rows=819/819
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,contract_rolls,11
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,cleaning_adjustments,0
-2026-12-07 22:58:21.001210+00:00,PS,daily_bars,OK,research_eligibility,eligible_rows=471/471
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,contract_rolls,21
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,WARN,cleaning_adjustments,3
-2026-12-07 22:58:21.001210+00:00,RB,daily_bars,OK,research_eligibility,eligible_rows=1679/1679
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,required_columns,complete
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,duplicate_keys,0
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,ohlc_integrity,0
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,freshness,"latest=2026-12-07, business_days_lag=1, calendar_days=1"
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,contract_lineage,complete
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,contract_rolls,27
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,WARN,missing_fields,turnover
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,WARN,cleaning_adjustments,1
-2026-12-07 22:58:21.001210+00:00,SI,daily_bars,OK,research_eligibility,eligible_rows=958/958
-2026-12-07 22:58:21.001210+00:00,HC,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,HC,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,HC,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,I,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,I,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,I,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,J,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,J,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,J,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,JM,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,JM,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,JM,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,LC,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,LC,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,LC,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,PS,features_daily,WARN,sample_insufficiency,var99=insufficient_sample
-2026-12-07 22:58:21.001210+00:00,PS,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,PS,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,RB,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,RB,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,RB,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,SI,features_daily,OK,sample_insufficiency,var99=ok
-2026-12-07 22:58:21.001210+00:00,SI,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
-2026-12-07 22:58:21.001210+00:00,SI,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,contract_rolls,21
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,WARN,cleaning_adjustments,3
+2026-12-08 21:26:21.344217+00:00,HC,daily_bars,OK,research_eligibility,eligible_rows=1680/1680
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,contract_rolls,21
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,WARN,cleaning_adjustments,108
+2026-12-08 21:26:21.344217+00:00,I,daily_bars,OK,research_eligibility,eligible_rows=1680/1680
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,contract_rolls,20
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,WARN,cleaning_adjustments,108
+2026-12-08 21:26:21.344217+00:00,J,daily_bars,OK,research_eligibility,eligible_rows=1680/1680
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,contract_rolls,20
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,WARN,cleaning_adjustments,108
+2026-12-08 21:26:21.344217+00:00,JM,daily_bars,OK,research_eligibility,eligible_rows=1680/1680
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,contract_rolls,11
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,WARN,cleaning_adjustments,1
+2026-12-08 21:26:21.344217+00:00,LC,daily_bars,OK,research_eligibility,eligible_rows=820/820
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,contract_rolls,11
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,cleaning_adjustments,0
+2026-12-08 21:26:21.344217+00:00,PS,daily_bars,OK,research_eligibility,eligible_rows=472/472
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,contract_rolls,21
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,WARN,cleaning_adjustments,3
+2026-12-08 21:26:21.344217+00:00,RB,daily_bars,OK,research_eligibility,eligible_rows=1680/1680
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,required_columns,complete
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,duplicate_keys,0
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,ohlc_integrity,0
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,freshness,"latest=2026-12-08, business_days_lag=1, calendar_days=1"
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,contract_lineage,complete
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,contract_rolls,27
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,WARN,missing_fields,turnover
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,WARN,cleaning_adjustments,1
+2026-12-08 21:26:21.344217+00:00,SI,daily_bars,OK,research_eligibility,eligible_rows=959/959
+2026-12-08 21:26:21.344217+00:00,HC,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,HC,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,HC,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,I,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,I,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,I,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,J,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,J,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,J,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,JM,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,JM,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,JM,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,LC,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,LC,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,LC,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,PS,features_daily,WARN,sample_insufficiency,var99=insufficient_sample
+2026-12-08 21:26:21.344217+00:00,PS,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,PS,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,RB,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,RB,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,RB,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,SI,features_daily,OK,sample_insufficiency,var99=ok
+2026-12-08 21:26:21.344217+00:00,SI,features_daily,WARN,feature_missing_amihud,upstream data unavailable; no proxy generated
+2026-12-08 21:26:21.344217+00:00,SI,features_daily,WARN,feature_missing_top20_net_ratio,upstream data unavailable; no proxy generated
