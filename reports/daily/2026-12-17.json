@@ -1,0 +1,973 @@
+{
+  "trade_date": "2026-12-17",
+  "symbols": {
+    "I": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "I2705",
+        "close": 627.0,
+        "volume": 295457,
+        "open_interest": 604267,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.06466767452165072,
+          "var95": -0.007867002337010525,
+          "var99": -0.013142491124429317,
+          "cvar95": -0.010483938396295423,
+          "cvar99": -0.014737779920987371,
+          "skew60": -0.6644257884073111,
+          "kurtosis60": 0.5553847117151145,
+          "max_drawdown_250": -0.12361780550042534,
+          "drawdown_duration": 715,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": -4817.0,
+          "oi_change_pct": -0.00790859717214698,
+          "oi_percentile_250": 0.78,
+          "price_oi_quadrant": "PRICE_UP_OI_DOWN",
+          "volume_oi": 0.4889510762626455,
+          "roll_yield_user": -0.052870090634441085,
+          "roll_yield_research": 0.052870090634441085,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 1551.7,
+          "ma20": 1566.325,
+          "ma60": 1581.0916666666667,
+          "momentum5": -0.009563277016257588,
+          "momentum20": -0.0009646302250804206,
+          "price_pct_120": 0.05,
+          "hurst_rs_120": 0.8746008609027629,
+          "fractal_katz_120": 1.000002227399784,
+          "rv_term_structure": 1.1575424752159067,
+          "relative_strength": 0.25,
+          "breadth": 0.8
+        },
+        "state_classification": "TRANSITION",
+        "state_change": "NEW_SHORT_TREND -> TRANSITION",
+        "historical_analogs": [
+          {
+            "trade_date": "2026-09-02",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7064806534840052,
+            "future_return_5d": 0.014805675508945182,
+            "future_return_20d": -0.019432449105490468,
+            "future_return_40d": -0.014188772362739077,
+            "future_max_drawdown": -0.019432449105490468,
+            "future_max_rebound": 0.018815545959284474,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-08-19",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.6854185606300287,
+            "future_return_5d": 0.004941321803582532,
+            "future_return_20d": -0.0018529956763434496,
+            "future_return_40d": -0.026559604694255667,
+            "future_max_drawdown": -0.0030883261272390827,
+            "future_max_rebound": 0.02007411982705376,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-08-18",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.6849815313886969,
+            "future_return_5d": -0.00030845157310299687,
+            "future_return_20d": -0.004009870450339292,
+            "future_return_40d": -0.020049352251696462,
+            "future_max_drawdown": -0.004318322023442289,
+            "future_max_rebound": 0.018815545959284474,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2025-04-11",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.6820661004356398,
+            "future_return_5d": -0.00580457916801036,
+            "future_return_20d": 0.018703643985811036,
+            "future_return_40d": -0.0025798129635601352,
+            "future_max_drawdown": -0.009351821992905518,
+            "future_max_rebound": 0.018703643985811036,
+            "event_type": "LOW_CONTINUE"
+          },
+          {
+            "trade_date": "2026-09-01",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.6805788224572158,
+            "future_return_5d": 0.011019283746556363,
+            "future_return_20d": -0.014692378328741929,
+            "future_return_40d": -0.027242118151209027,
+            "future_max_drawdown": -0.01683501683501687,
+            "future_max_rebound": 0.011019283746556363,
+            "event_type": "NONE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "JM": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "JM2705",
+        "close": 1409.5,
+        "volume": 393159,
+        "open_interest": 361504,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.17931507464759144,
+          "var95": -0.02329747382576121,
+          "var99": -0.033681056976593286,
+          "cvar95": -0.031021371652347383,
+          "cvar99": -0.045229261819839994,
+          "skew60": -0.3212787181023205,
+          "kurtosis60": 1.0507441300612737,
+          "max_drawdown_250": -0.5433715220949263,
+          "drawdown_duration": 1255,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": 26040.0,
+          "oi_change_pct": 0.07762382848830285,
+          "oi_percentile_250": 0.12,
+          "price_oi_quadrant": "PRICE_UP_OI_UP",
+          "volume_oi": 1.0875647295742232,
+          "roll_yield_user": -0.08474025974025974,
+          "roll_yield_research": 0.08474025974025974,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 1981.5,
+          "ma20": 1965.875,
+          "ma60": 1935.525,
+          "momentum5": 0.031106578276389518,
+          "momentum20": 0.09267765468792222,
+          "price_pct_120": 0.7916666666666666,
+          "hurst_rs_120": 1.0457675809516274,
+          "fractal_katz_120": 1.0000223369815233,
+          "rv_term_structure": 0.5232633899660928,
+          "relative_strength": 0.75,
+          "breadth": 0.8
+        },
+        "state_classification": "HEALTHY_TREND",
+        "state_change": "UNCHANGED",
+        "historical_analogs": [
+          {
+            "trade_date": "2023-11-15",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7912880297060315,
+            "future_return_5d": 0.012066831683168244,
+            "future_return_20d": -0.020884900990098987,
+            "future_return_40d": -0.050278465346534684,
+            "future_max_drawdown": -0.020884900990098987,
+            "future_max_rebound": 0.056157178217821846,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-11-16",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7794030249276791,
+            "future_return_5d": -0.020300751879699264,
+            "future_return_20d": -0.05353383458646621,
+            "future_return_40d": -0.08135338345864662,
+            "future_max_drawdown": -0.05353383458646621,
+            "future_max_rebound": 0.026616541353383427,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-11-08",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7677667130829737,
+            "future_return_5d": 0.010157837162056538,
+            "future_return_20d": 0.0190654789810909,
+            "future_return_40d": -0.015002344116268218,
+            "future_max_drawdown": 0.002187841850289196,
+            "future_max_rebound": 0.06688545085169562,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-11-07",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7663999352884959,
+            "future_return_5d": 0.029486366518706397,
+            "future_return_20d": 0.02473050095117313,
+            "future_return_40d": 0.02694990488268867,
+            "future_max_drawdown": 0.01442612555485101,
+            "future_max_rebound": 0.08227647431832597,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-11-13",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7593598865583858,
+            "future_return_5d": 0.015195702225633045,
+            "future_return_20d": -0.010897927858787404,
+            "future_return_40d": -0.0629316960859555,
+            "future_max_drawdown": -0.010897927858787404,
+            "future_max_rebound": 0.04788948580199537,
+            "event_type": "HIGH_CONTINUE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "J": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "J2701",
+        "close": 2195.5,
+        "volume": 28014,
+        "open_interest": 34370,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.1066782185467937,
+          "var95": -0.016592824929897453,
+          "var99": -0.02318393986846221,
+          "cvar95": -0.020776288244796996,
+          "cvar99": -0.03121334255370225,
+          "skew60": -0.2757211701122895,
+          "kurtosis60": 1.0293162884441076,
+          "max_drawdown_250": -0.43568464730290457,
+          "drawdown_duration": 1135,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": -5576.0,
+          "oi_change_pct": -0.1395884443999399,
+          "oi_percentile_250": 0.3,
+          "price_oi_quadrant": "PRICE_DOWN_OI_DOWN",
+          "volume_oi": 0.815071283095723,
+          "roll_yield_user": -0.07173764518332953,
+          "roll_yield_research": 0.07173764518332953,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 3240.1,
+          "ma20": 3169.75,
+          "ma60": 3056.85,
+          "momentum5": 0.0044787644787644965,
+          "momentum20": 0.1021860701576005,
+          "price_pct_120": 0.975,
+          "hurst_rs_120": 1.0320271130157281,
+          "fractal_katz_120": 1.0000107320563127,
+          "rv_term_structure": 0.5839459736493057,
+          "relative_strength": 0.875,
+          "breadth": 0.8
+        },
+        "state_classification": "HEALTHY_TREND",
+        "state_change": "UNCHANGED",
+        "historical_analogs": [
+          {
+            "trade_date": "2023-09-19",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7145039407603794,
+            "future_return_5d": -0.02976944514821378,
+            "future_return_20d": -0.01646820369901192,
+            "future_return_40d": 0.035343298707879445,
+            "future_max_drawdown": -0.05155814542690651,
+            "future_max_rebound": 0.011527742589308332,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-09-13",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7144384686743926,
+            "future_return_5d": 0.0345944545218968,
+            "future_return_20d": -0.018916817828453003,
+            "future_return_40d": 0.06970717802539528,
+            "future_max_drawdown": -0.018916817828453003,
+            "future_max_rebound": 0.0345944545218968,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-09-21",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.707759120419401,
+            "future_return_5d": 0.017633529261436243,
+            "future_return_20d": -0.002044467160746244,
+            "future_return_40d": 0.06312292358803995,
+            "future_max_drawdown": -0.043317147968310765,
+            "future_max_rebound": 0.017633529261436243,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-09-25",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7041484723235438,
+            "future_return_5d": -0.030782986332865026,
+            "future_return_20d": -0.0048537488823604535,
+            "future_return_40d": 0.05913909822454966,
+            "future_max_drawdown": -0.04368373994124408,
+            "future_max_rebound": 0.01724358155575434,
+            "event_type": "HIGH_CONTINUE"
+          },
+          {
+            "trade_date": "2023-09-18",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.6999224116130507,
+            "future_return_5d": -0.011614695114253282,
+            "future_return_20d": -0.042671379876278226,
+            "future_return_40d": 0.027016790809241353,
+            "future_max_drawdown": -0.05479106173462944,
+            "future_max_rebound": 0.008079787905567404,
+            "event_type": "HIGH_CONTINUE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "RB": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "RB2705",
+        "close": 2967.0,
+        "volume": 592116,
+        "open_interest": 1793290,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.08371419167541509,
+          "var95": -0.00878983533420765,
+          "var99": -0.017599796689125185,
+          "cvar95": -0.01244626612859821,
+          "cvar99": -0.023954341501375497,
+          "skew60": -0.5712935341211014,
+          "kurtosis60": 0.7489659089229932,
+          "max_drawdown_250": -0.5081890500701919,
+          "drawdown_duration": 1360,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": -32828.0,
+          "oi_change_pct": -0.017976932487385855,
+          "oi_percentile_250": 0.648,
+          "price_oi_quadrant": "PRICE_UP_OI_DOWN",
+          "volume_oi": 0.3301841866067396,
+          "roll_yield_user": -0.023692003948667325,
+          "roll_yield_research": 0.023692003948667325,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 3171.8,
+          "ma20": 3226.1,
+          "ma60": 3241.9333333333334,
+          "momentum5": -0.008722741433021763,
+          "momentum20": 0.0018891687657429657,
+          "price_pct_120": 0.058333333333333334,
+          "hurst_rs_120": 0.8193951650730267,
+          "fractal_katz_120": 1.000002941025814,
+          "rv_term_structure": 1.2446351824832138,
+          "relative_strength": 0.375,
+          "breadth": 0.8
+        },
+        "state_classification": "TRANSITION",
+        "state_change": "UNCHANGED",
+        "historical_analogs": [
+          {
+            "trade_date": "2026-06-24",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.5892426517459698,
+            "future_return_5d": -0.013087447947650155,
+            "future_return_20d": -0.008328375966686452,
+            "future_return_40d": -0.027959547888161795,
+            "future_max_drawdown": -0.016954193932183226,
+            "future_max_rebound": 0.0011897679952408424,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-06-26",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.5849623780581285,
+            "future_return_5d": -0.009270334928229707,
+            "future_return_20d": -0.005083732057416301,
+            "future_return_40d": -0.01614832535885169,
+            "future_max_drawdown": -0.011662679425837319,
+            "future_max_rebound": 0.006578947368421018,
+            "event_type": "LOW_CONTINUE"
+          },
+          {
+            "trade_date": "2026-06-23",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.5785236739891183,
+            "future_return_5d": -0.007136485280999083,
+            "future_return_20d": -0.005055010407374327,
+            "future_return_40d": -0.026464466250371688,
+            "future_max_drawdown": -0.01724650609574785,
+            "future_max_rebound": 0.000892060660124816,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-06-25",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.5776479982360125,
+            "future_return_5d": -0.009256494475962995,
+            "future_return_20d": -0.003881755747984439,
+            "future_return_40d": -0.01970737533592115,
+            "future_max_drawdown": -0.013138250223947434,
+            "future_max_rebound": 0.0050761421319796,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-06-29",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.5755652694075265,
+            "future_return_5d": -0.006873879258816551,
+            "future_return_20d": -0.005080693365212219,
+            "future_return_40d": -0.008667065152420772,
+            "future_max_drawdown": -0.012253436939629436,
+            "future_max_rebound": 0.00597728631201444,
+            "event_type": "LOW_CONTINUE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "HC": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "HC2705",
+        "close": 3130.0,
+        "volume": 568023,
+        "open_interest": 1624201,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.06772018924804889,
+          "var95": -0.006702316645472444,
+          "var99": -0.014865489850166806,
+          "cvar95": -0.008771704983663028,
+          "cvar99": -0.01952523599185101,
+          "skew60": 0.07410533797427485,
+          "kurtosis60": 0.3646078117722567,
+          "max_drawdown_250": -0.4264664608476003,
+          "drawdown_duration": 1360,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": -44311.0,
+          "oi_change_pct": -0.026557195872729755,
+          "oi_percentile_250": 0.808,
+          "price_oi_quadrant": "PRICE_UP_OI_DOWN",
+          "volume_oi": 0.34972457226660986,
+          "roll_yield_user": -0.001594896331738437,
+          "roll_yield_research": 0.001594896331738437,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 4108.8,
+          "ma20": 4152.55,
+          "ma60": 4197.666666666667,
+          "momentum5": -0.0021749637506041086,
+          "momentum20": 0.002914743745445758,
+          "price_pct_120": 0.08333333333333333,
+          "hurst_rs_120": 0.8743485667167546,
+          "fractal_katz_120": 1.0000017049262473,
+          "rv_term_structure": 1.5924305310252602,
+          "relative_strength": 0.5,
+          "breadth": 0.8
+        },
+        "state_classification": "TRANSITION",
+        "state_change": "UNCHANGED",
+        "historical_analogs": [
+          {
+            "trade_date": "2025-06-16",
+            "market_state": "POTENTIAL_BOTTOM",
+            "similarity_score": 0.7218939512532911,
+            "future_return_5d": 0.001941276389225921,
+            "future_return_20d": 0.04173744236835719,
+            "future_return_40d": 0.08760009706381955,
+            "future_max_drawdown": -0.002669255035185669,
+            "future_max_rebound": 0.04173744236835719,
+            "event_type": "LOW_CONTINUE"
+          },
+          {
+            "trade_date": "2026-07-06",
+            "market_state": "TRANSITION",
+            "similarity_score": 0.7151565204027043,
+            "future_return_5d": -0.003955328059562557,
+            "future_return_20d": -0.021405304792926905,
+            "future_return_40d": 0.028617961842717587,
+            "future_max_drawdown": -0.021405304792926905,
+            "future_max_rebound": 0.008841321544904579,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-07-03",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.7111559306288309,
+            "future_return_5d": 0.002798507462686617,
+            "future_return_20d": -0.013759328358208922,
+            "future_return_40d": 0.021455223880596952,
+            "future_max_drawdown": -0.013759328358208922,
+            "future_max_rebound": 0.011194029850746245,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-07-02",
+            "market_state": "TRANSITION",
+            "similarity_score": 0.706380077522372,
+            "future_return_5d": 0.0034948741845293174,
+            "future_return_20d": -0.010018639328984169,
+            "future_return_40d": 0.013746505125815434,
+            "future_max_drawdown": -0.010018639328984169,
+            "future_max_rebound": 0.010251630941286116,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2025-06-17",
+            "market_state": "POTENTIAL_BOTTOM",
+            "similarity_score": 0.7057960605640607,
+            "future_return_5d": 0.0014598540145984717,
+            "future_return_20d": 0.04038929440389305,
+            "future_return_40d": 0.0951338199513383,
+            "future_max_drawdown": 0.0012165450121655041,
+            "future_max_rebound": 0.0445255474452555,
+            "event_type": "NONE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "LC": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "LC2705",
+        "close": 90840.0,
+        "volume": 301503,
+        "open_interest": 359521,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.5033865108561352,
+          "var95": -0.07020791280019918,
+          "var99": -0.1073000080054202,
+          "cvar95": -0.1003214074371801,
+          "cvar99": -0.11876043383144248,
+          "skew60": -0.39989527481144327,
+          "kurtosis60": 0.32864162232341837,
+          "max_drawdown_250": -0.7190507293707816,
+          "drawdown_duration": 817,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": 11683.0,
+          "oi_change_pct": 0.03358747462899392,
+          "oi_percentile_250": 0.348,
+          "price_oi_quadrant": "PRICE_UP_OI_UP",
+          "volume_oi": 0.8386241693809263,
+          "roll_yield_user": -0.014344707672245164,
+          "roll_yield_research": 0.014344707672245164,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 71380.0,
+          "ma20": 69422.0,
+          "ma60": 79953.33333333333,
+          "momentum5": 0.09997076878105826,
+          "momentum20": 0.010201342281879189,
+          "price_pct_120": 0.2833333333333333,
+          "hurst_rs_120": 0.9822944270580176,
+          "fractal_katz_120": 1.0001253253890512,
+          "rv_term_structure": 0.5798673725918886,
+          "relative_strength": 0.625,
+          "breadth": 0.6666666666666666
+        },
+        "state_classification": "TRANSITION",
+        "state_change": "NEW_SHORT_TREND -> TRANSITION",
+        "historical_analogs": [
+          {
+            "trade_date": "2026-09-02",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7561266983732465,
+            "future_return_5d": -0.09275656844244451,
+            "future_return_20d": -0.2720278705182174,
+            "future_return_40d": -0.4587022789955001,
+            "future_max_drawdown": -0.2720278705182174,
+            "future_max_rebound": -0.03556394251705619,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-08-20",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.7040109762489969,
+            "future_return_5d": -0.0010358094110684002,
+            "future_return_20d": -0.15522343888724477,
+            "future_return_40d": -0.40603728913879844,
+            "future_max_drawdown": -0.19488014205386206,
+            "future_max_rebound": 0.0654039656703167,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-08-19",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.6746041259594432,
+            "future_return_5d": 0.011222504863085403,
+            "future_return_20d": -0.18584468053269487,
+            "future_return_40d": -0.4225647164447105,
+            "future_max_drawdown": -0.18584468053269487,
+            "future_max_rebound": 0.07736046685620224,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-09-03",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.6704694030664219,
+            "future_return_5d": -0.06456953642384111,
+            "future_return_20d": -0.24744130042143286,
+            "future_return_40d": -0.429108970499699,
+            "future_max_drawdown": -0.24744130042143286,
+            "future_max_rebound": -0.04816375677302831,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-08-11",
+            "market_state": "TRANSITION",
+            "similarity_score": 0.6654624199389975,
+            "future_return_5d": 0.06200122774708405,
+            "future_return_20d": -0.029465930018416242,
+            "future_return_40d": -0.35620012277470836,
+            "future_max_drawdown": -0.041282995702885183,
+            "future_max_rebound": 0.1049723756906078,
+            "event_type": "NONE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "SI": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "SI2702",
+        "close": 8450.0,
+        "volume": 115259,
+        "open_interest": 179505,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.5711491920060047,
+          "var95": -0.041921372585635136,
+          "var99": -0.09656980514467468,
+          "cvar95": -0.06573079764946216,
+          "cvar99": -0.11983457357698182,
+          "skew60": -0.4599913898117828,
+          "kurtosis60": 1.9574697211205088,
+          "max_drawdown_250": -0.8528778913394298,
+          "drawdown_duration": 945,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": -4901.0,
+          "oi_change_pct": -0.026577226337537785,
+          "oi_percentile_250": 0.176,
+          "price_oi_quadrant": "PRICE_UP_OI_DOWN",
+          "volume_oi": 0.6420935349990251,
+          "roll_yield_user": -0.0023612750885478157,
+          "roll_yield_research": 0.0023612750885478157,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 2877.0,
+          "ma20": 2919.5,
+          "ma60": 3042.5,
+          "momentum5": 0.01686340640809436,
+          "momentum20": -0.033653846153846145,
+          "price_pct_120": 0.2833333333333333,
+          "hurst_rs_120": 0.9948917041266154,
+          "fractal_katz_120": 1.0000745869355103,
+          "rv_term_structure": 1.5859390931610526,
+          "relative_strength": 0.125,
+          "breadth": 0.6666666666666666
+        },
+        "state_classification": "TRANSITION",
+        "state_change": "NEW_SHORT_TREND -> TRANSITION",
+        "historical_analogs": [
+          {
+            "trade_date": "2026-03-12",
+            "market_state": "LONG_LIQUIDATION",
+            "similarity_score": 0.6592948849823546,
+            "future_return_5d": -0.1031518624641834,
+            "future_return_20d": -0.11318051575931232,
+            "future_return_40d": -0.011461318051575908,
+            "future_max_drawdown": -0.11318051575931232,
+            "future_max_rebound": 0.035816618911174825,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-06-09",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.646158835500791,
+            "future_return_5d": 0.03230769230769237,
+            "future_return_20d": -0.10615384615384615,
+            "future_return_40d": -0.04461538461538461,
+            "future_max_drawdown": -0.10615384615384615,
+            "future_max_rebound": 0.08307692307692305,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-03-11",
+            "market_state": "NEW_SHORT_TREND",
+            "similarity_score": 0.6441146312763093,
+            "future_return_5d": -0.07070707070707072,
+            "future_return_20d": -0.10389610389610393,
+            "future_return_40d": 0.018759018759018753,
+            "future_max_drawdown": -0.10389610389610393,
+            "future_max_rebound": 0.04329004329004338,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2024-09-27",
+            "market_state": "TRANSITION",
+            "similarity_score": 0.6396229712296216,
+            "future_return_5d": -0.011363636363636354,
+            "future_return_20d": 0.02083333333333326,
+            "future_return_40d": -0.04103535353535348,
+            "future_max_drawdown": -0.03472222222222221,
+            "future_max_rebound": 0.052398989898989834,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2024-09-30",
+            "market_state": "TRANSITION",
+            "similarity_score": 0.6367781355962469,
+            "future_return_5d": -0.03469640644361838,
+            "future_return_20d": 0.0024783147459728205,
+            "future_return_40d": -0.07125154894671626,
+            "future_max_drawdown": -0.05266418835192066,
+            "future_max_rebound": 0.03283767038413887,
+            "event_type": "NONE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    },
+    "PS": {
+      "data_facts": {
+        "trade_date": "2026-12-17",
+        "source": "SINA_PUBLIC_API",
+        "contract": "PS2701",
+        "close": 35565.0,
+        "volume": 27238,
+        "open_interest": 20811,
+        "roll_flag": false,
+        "lineage_status": "complete"
+      },
+      "calculation_results": {
+        "survival_layer": {
+          "rv20": 0.35148068486955114,
+          "var95": -0.040091011051638224,
+          "var99": null,
+          "cvar95": -0.0543426746912655,
+          "cvar99": null,
+          "skew60": 0.3446631221468969,
+          "kurtosis60": -0.6847572139847157,
+          "max_drawdown_250": -0.5941399017950575,
+          "drawdown_duration": 242,
+          "amihud": null
+        },
+        "positioning_layer": {
+          "oi_change": -6641.0,
+          "oi_change_pct": -0.2419131575112924,
+          "oi_percentile_250": 0.004,
+          "price_oi_quadrant": "PRICE_UP_OI_DOWN",
+          "volume_oi": 1.3088270626111191,
+          "roll_yield_user": 0.0009841135948263741,
+          "roll_yield_research": -0.0009841135948263741,
+          "basis_momentum_20": null,
+          "top20_net_ratio": null
+        },
+        "timing_layer": {
+          "ma5": 28307.0,
+          "ma20": 26848.5,
+          "ma60": 28437.916666666668,
+          "momentum5": 0.08610495195861056,
+          "momentum20": 0.1267011692543607,
+          "price_pct_120": 0.44166666666666665,
+          "hurst_rs_120": 1.0106672269853052,
+          "fractal_katz_120": 1.0000510094094188,
+          "rv_term_structure": 0.5647965735923373,
+          "relative_strength": 1.0,
+          "breadth": 0.6666666666666666
+        },
+        "state_classification": "SHORT_SQUEEZE",
+        "state_change": "UNCHANGED",
+        "historical_analogs": [
+          {
+            "trade_date": "2026-09-01",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.5650607344920352,
+            "future_return_5d": -0.02453894223441544,
+            "future_return_20d": -0.04313366864807189,
+            "future_return_40d": -0.15912208504801095,
+            "future_max_drawdown": -0.05334552659655545,
+            "future_max_rebound": -0.0062490474013108255,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-09-03",
+            "market_state": "SHORT_SQUEEZE",
+            "similarity_score": 0.5625281727461342,
+            "future_return_5d": -0.021877424359968978,
+            "future_return_20d": -0.040341349883630695,
+            "future_return_40d": -0.13359193173002326,
+            "future_max_drawdown": -0.040341349883630695,
+            "future_max_rebound": 0.011636927851047307,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-09-02",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.559740338281118,
+            "future_return_5d": 0.0225516480050465,
+            "future_return_20d": -0.017820533038952813,
+            "future_return_40d": -0.10140356410660778,
+            "future_max_drawdown": -0.020501498186405898,
+            "future_max_rebound": 0.028228985964358966,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-08-31",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.5579701331702215,
+            "future_return_5d": 0.0009422110552763652,
+            "future_return_20d": -0.024654522613065333,
+            "future_return_40d": -0.15106783919597988,
+            "future_max_drawdown": -0.024654522613065333,
+            "future_max_rebound": 0.030307788944723635,
+            "event_type": "NONE"
+          },
+          {
+            "trade_date": "2026-09-04",
+            "market_state": "HEALTHY_TREND",
+            "similarity_score": 0.5543979448465197,
+            "future_return_5d": -0.04033742331288348,
+            "future_return_20d": -0.07960122699386507,
+            "future_return_40d": -0.12638036809815956,
+            "future_max_drawdown": -0.07960122699386507,
+            "future_max_rebound": -0.0027607361963190025,
+            "event_type": "NONE"
+          }
+        ]
+      },
+      "research_interpretation": "由黑色期货研究室结合机制、反例与下一验证变量生成；本文件不自动生成方向结论。",
+      "hypotheses_to_validate": [
+        "检查期限结构和持仓数据缺口",
+        "核对状态变化是否由真实合约收益驱动"
+      ],
+      "risk_flags": [],
+      "missing_data": [
+        "turnover"
+      ],
+      "confidence": "MEDIUM"
+    }
+  },
+  "change_vs_yesterday": {
+    "I": "NEW_SHORT_TREND -> TRANSITION",
+    "JM": "UNCHANGED",
+    "J": "UNCHANGED",
+    "RB": "UNCHANGED",
+    "HC": "UNCHANGED",
+    "LC": "NEW_SHORT_TREND -> TRANSITION",
+    "SI": "NEW_SHORT_TREND -> TRANSITION",
+    "PS": "UNCHANGED"
+  },
+  "governance": {
+    "statistics_generated_by": "deterministic_feature_engine",
+    "llm_numeric_estimation": false,
+    "evidence_scope": "local_evidence",
+    "provider_continuous_research_disabled_without_lineage": true
+  }
+}
