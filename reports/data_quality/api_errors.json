@@ -43,9 +43,9 @@
   },
   {
     "symbol": "LC",
-    "contract": "LC2302",
+    "contract": "LC2304",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2302 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 LC2304 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -55,15 +55,9 @@
   },
   {
     "symbol": "LC",
-    "contract": "LC2307",
+    "contract": "LC2302",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2307 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "LC",
-    "contract": "LC2304",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2304 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 LC2302 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -79,15 +73,15 @@
   },
   {
     "symbol": "LC",
-    "contract": "LC2311",
+    "contract": "LC2307",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2311 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 LC2307 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
-    "contract": "LC2309",
+    "contract": "LC2311",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2309 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 LC2311 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -97,27 +91,15 @@
   },
   {
     "symbol": "LC",
+    "contract": "LC2309",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2309 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
     "contract": "LC2312",
     "stage": "contract_history",
     "error": "ValueError('未获取到 LC2312 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2203",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2203 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2202",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2202 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2205",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2205 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -127,21 +109,21 @@
   },
   {
     "symbol": "SI",
+    "contract": "SI2202",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2202 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2203",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2203 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
     "contract": "SI2204",
     "stage": "contract_history",
     "error": "ValueError('未获取到 SI2204 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2207",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2207 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2208",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2208 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -151,21 +133,27 @@
   },
   {
     "symbol": "SI",
+    "contract": "SI2205",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2205 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2207",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2207 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
     "contract": "SI2210",
     "stage": "contract_history",
     "error": "ValueError('未获取到 SI2210 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
-    "contract": "SI2209",
+    "contract": "SI2208",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2209 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2212",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2212 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2208 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -175,9 +163,9 @@
   },
   {
     "symbol": "SI",
-    "contract": "SI2302",
+    "contract": "SI2212",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2302 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2212 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -187,15 +175,15 @@
   },
   {
     "symbol": "SI",
-    "contract": "SI2305",
+    "contract": "SI2209",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2305 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2209 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
-    "contract": "SI2304",
+    "contract": "SI2302",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2304 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2302 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -205,15 +193,27 @@
   },
   {
     "symbol": "SI",
-    "contract": "SI2307",
+    "contract": "SI2304",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2307 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2304 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
     "contract": "SI2306",
     "stage": "contract_history",
     "error": "ValueError('未获取到 SI2306 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2305",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2305 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2307",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2307 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -223,21 +223,9 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2405",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2405 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "PS",
     "contract": "PS2402",
     "stage": "contract_history",
     "error": "ValueError('未获取到 PS2402 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "PS",
-    "contract": "PS2406",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2406 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -253,33 +241,21 @@
   },
   {
     "symbol": "PS",
+    "contract": "PS2406",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2406 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
     "contract": "PS2407",
     "stage": "contract_history",
     "error": "ValueError('未获取到 PS2407 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
-    "contract": "PS2408",
+    "contract": "PS2405",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2408 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "PS",
-    "contract": "PS2411",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2411 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "PS",
-    "contract": "PS2412",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2412 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "PS",
-    "contract": "PS2409",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2409 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2405 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -289,21 +265,27 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2502",
+    "contract": "PS2409",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2502 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2409 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
-    "contract": "PS2505",
+    "contract": "PS2412",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2505 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2412 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
-    "contract": "PS2503",
+    "contract": "PS2411",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2503 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2411 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2408",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2408 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -313,8 +295,26 @@
   },
   {
     "symbol": "PS",
+    "contract": "PS2502",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2502 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2503",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2503 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
     "contract": "PS2504",
     "stage": "contract_history",
     "error": "ValueError('未获取到 PS2504 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2505",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2505 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   }
 ]
