@@ -1,9 +1,20 @@
 [
   {
+    "symbol": "JM",
+    "stage": "provider_continuous",
+    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+  },
+  {
     "symbol": "I",
     "contract": "I1901",
     "stage": "contract_history",
     "error": "ValueError('未获取到 I1901 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "I",
+    "contract": "I2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 I2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "JM",
@@ -12,10 +23,58 @@
     "error": "ValueError('未获取到 JM1901 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
+    "symbol": "I",
+    "contract": "I2801",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 I2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "I",
+    "contract": "I2809",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 I2809 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "JM",
+    "contract": "JM2801",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 JM2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "JM",
+    "contract": "JM2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 JM2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "JM",
+    "contract": "JM2809",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 JM2809 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
     "symbol": "J",
     "contract": "J1901",
     "stage": "contract_history",
     "error": "ValueError('未获取到 J1901 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "J",
+    "contract": "J2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 J2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "J",
+    "contract": "J2809",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 J2809 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "J",
+    "contract": "J2801",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 J2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "RB",
@@ -24,10 +83,40 @@
     "error": "ValueError('未获取到 RB1901 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
+    "symbol": "RB",
+    "contract": "RB2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 RB2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "RB",
+    "contract": "RB2810",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 RB2810 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
     "symbol": "HC",
     "contract": "HC1901",
     "stage": "contract_history",
     "error": "ValueError('未获取到 HC1901 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "HC",
+    "contract": "HC2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 HC2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "HC",
+    "contract": "HC2810",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 HC2810 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "HC",
+    "contract": "HC2801",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 HC2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -48,10 +137,16 @@
     "error": "ValueError('未获取到 LC2303 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
-    "symbol": "LC",
-    "contract": "LC2305",
+    "symbol": "RB",
+    "contract": "RB2801",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2305 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 RB2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2307",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2307 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -61,9 +156,9 @@
   },
   {
     "symbol": "LC",
-    "contract": "LC2307",
+    "contract": "LC2305",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 LC2307 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 LC2305 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -79,9 +174,21 @@
   },
   {
     "symbol": "LC",
+    "contract": "LC2306",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2306 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
     "contract": "LC2311",
     "stage": "contract_history",
     "error": "ValueError('未获取到 LC2311 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2310",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2310 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "LC",
@@ -91,9 +198,63 @@
   },
   {
     "symbol": "LC",
-    "contract": "LC2306",
+    "contract": "LC2801",
     "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+    "error": "ValueError('未获取到 LC2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2804",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2804 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2802",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2802 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2803",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2803 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2807",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2807 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2808",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2808 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2809",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2809 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2806",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2806 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2812",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2812 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -103,15 +264,27 @@
   },
   {
     "symbol": "LC",
-    "contract": "LC2310",
+    "contract": "LC2810",
     "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+    "error": "ValueError('未获取到 LC2810 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
     "contract": "SI2202",
     "stage": "contract_history",
     "error": "ValueError('未获取到 SI2202 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "LC",
+    "contract": "LC2811",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 LC2811 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2205",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2205 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -121,9 +294,9 @@
   },
   {
     "symbol": "SI",
-    "contract": "SI2205",
+    "contract": "SI2207",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2205 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2207 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -139,15 +312,15 @@
   },
   {
     "symbol": "SI",
-    "contract": "SI2209",
+    "contract": "SI2206",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2209 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2206 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
-    "contract": "SI2207",
+    "contract": "SI2209",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2207 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2209 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -169,15 +342,27 @@
   },
   {
     "symbol": "SI",
+    "contract": "SI2302",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2302 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
     "contract": "SI2301",
     "stage": "contract_history",
     "error": "ValueError('未获取到 SI2301 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
-    "contract": "SI2302",
+    "contract": "SI2304",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2302 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2304 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2303",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2303 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
@@ -199,21 +384,69 @@
   },
   {
     "symbol": "SI",
-    "contract": "SI2304",
+    "contract": "SI2801",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 SI2304 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 SI2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
-    "contract": "SI2206",
+    "contract": "SI2803",
     "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+    "error": "ValueError('未获取到 SI2803 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "SI",
-    "contract": "SI2303",
+    "contract": "SI2802",
     "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+    "error": "ValueError('未获取到 SI2802 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2806",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2806 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2807",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2807 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2808",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2808 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2804",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2804 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2809",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2809 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2810",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2810 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2812",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2812 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -223,9 +456,15 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2402",
+    "contract": "PS2403",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2402 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2403 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "SI",
+    "contract": "SI2811",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 SI2811 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -235,21 +474,21 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2403",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2403 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
-    "symbol": "SI",
-    "contract": "SI2612",
-    "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
-  },
-  {
-    "symbol": "PS",
     "contract": "PS2405",
     "stage": "contract_history",
     "error": "ValueError('未获取到 PS2405 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2402",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2402 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2407",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2407 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -264,18 +503,6 @@
     "error": "ValueError('未获取到 PS2408 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
-    "symbol": "SI",
-    "contract": "SI2703",
-    "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
-  },
-  {
-    "symbol": "PS",
-    "contract": "PS2410",
-    "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2410 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
-  },
-  {
     "symbol": "PS",
     "contract": "PS2409",
     "stage": "contract_history",
@@ -283,9 +510,9 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2411",
+    "contract": "PS2412",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2411 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2412 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -307,9 +534,15 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2412",
+    "contract": "PS2411",
     "stage": "contract_history",
-    "error": "ValueError('未获取到 PS2412 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+    "error": "ValueError('未获取到 PS2411 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2410",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2410 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
@@ -319,20 +552,80 @@
   },
   {
     "symbol": "PS",
-    "contract": "PS2407",
-    "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
-  },
-  {
-    "symbol": "PS",
     "contract": "PS2504",
     "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+    "error": "ValueError('未获取到 PS2504 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   },
   {
     "symbol": "PS",
-    "contract": "PS2701",
+    "contract": "PS2803",
     "stage": "contract_history",
-    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='stock2.finance.sina.com.cn', port=443): Read timed out. (read timeout=10)\"))"
+    "error": "ValueError('未获取到 PS2803 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2801",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2801 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2802",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2802 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2804",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2804 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2805",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2805 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2806",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2806 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2808",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2808 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2810",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2810 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2807",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2807 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2809",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2809 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2811",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2811 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
+  },
+  {
+    "symbol": "PS",
+    "contract": "PS2812",
+    "stage": "contract_history",
+    "error": "ValueError('未获取到 PS2812 的日频数据，请检查合约代码是否正确（单次仅支持单个合约，连续合约如 RB0）')"
   }
 ]
